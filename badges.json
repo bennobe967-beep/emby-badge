@@ -108,7 +108,7 @@
       "borderColor": "#00000000",
       "groupId": "video-tech",
       "id": "custom_dolby-vision_8",
-      "imageURL": "https://cdn.jsdelivr.net/gh/bennobe967-beep/emby-badge@main/img/dolby-vision-lightblue.svg",
+      "imageURL": "https://cdn.jsdelivr.net/gh/bennobe967-beep/emby-badge@main/img/dolby-vision-white.svg",
       "isEnabled": true,
       "name": "Dolby Vision (通用)",
       "pattern": "(?is)^(?!.*(?:profile[\\s:._-]*0?[5-8]|(?:^|[^a-z])p[. \\s_-]?0?[5-8]\\b|dvhe\\.0?[5-8]|dvh1\\.0?[5-8]|dvp0?[5-8]|dbvp0?[5-8])).*?\\b(dolby[\\s._-]*vision|dovi|dbv|dv)\\b(?![\\s._-]*(?:rip|dvd))",
