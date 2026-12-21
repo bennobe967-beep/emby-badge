@@ -223,6 +223,45 @@
     },
     {
       "borderColor": "#00000000",
+      "groupId": "dv-profile",
+      "id": "custom_dolby-vision-p5",
+      "imageURL": "https://raw.githubusercontent.com/bennobe967-beep/emby-badge/main/img/dolby-vision-p5-lightblue.svg",
+      "isEnabled": true,
+      "name": "Dolby Vision P5",
+      "pattern": "(?i)(?:\\bprofile[\\s:._-]*0?5(?:\\.\\d)?\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?5(?:\\.\\d)?\\b|\\b(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?5|0?5)(?:\\.\\d)?\\b|\\b(?:dbv|dv|dovi)p0?5\\b|(?:^|[^a-z])p0?5\\b)",
+      "tagColor": "#00000000",
+      "tagStyle": "filled",
+      "textColor": "#00000000",
+      "type": "filter"
+    },
+    {
+      "borderColor": "#00000000",
+      "groupId": "dv-profile",
+      "id": "custom_dolby-vision-p7",
+      "imageURL": "https://raw.githubusercontent.com/bennobe967-beep/emby-badge/main/img/dolby-vision-p7-lightblue.svg",
+      "isEnabled": true,
+      "name": "Dolby Vision P7",
+      "pattern": "(?i)(?:\\bprofile[\\s:._-]*0?7(?:\\.\\d)?\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?7(?:\\.\\d)?\\b|\\b(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?7|0?7)(?:\\.\\d)?\\b|\\b(?:dbv|dv|dovi)p0?7\\b|(?:^|[^a-z])p0?7\\b)",
+      "tagColor": "#00000000",
+      "tagStyle": "filled",
+      "textColor": "#00000000",
+      "type": "filter"
+    },
+    {
+      "borderColor": "#00000000",
+      "groupId": "dv-profile",
+      "id": "custom_dolby-vision-p8",
+      "imageURL": "https://raw.githubusercontent.com/bennobe967-beep/emby-badge/main/img/dolby-vision-p8-lightblue.svg",
+      "isEnabled": true,
+      "name": "Dolby Vision P8",
+      "pattern": "(?i)(?:\\bprofile[\\s:._-]*0?8(?:\\.\\d)?\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?8(?:\\.\\d)?\\b|\\b(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?8|0?8)(?:\\.\\d)?\\b|\\b(?:dbv|dv|dovi)p0?8\\b|(?:^|[^a-z])p0?8\\b)",
+      "tagColor": "#00000000",
+      "tagStyle": "filled",
+      "textColor": "#00000000",
+      "type": "filter"
+    },
+    {
+      "borderColor": "#00000000",
       "groupId": "audio-tech",
       "id": "custom_dolby-atmos_19",
       "imageURL": "https://raw.githubusercontent.com/bennobe967-beep/emby-badge/main/img/dolby-atmos-x.svg",
@@ -320,45 +359,6 @@
       "isEnabled": true,
       "name": "DTS",
       "pattern": "(?i)\\bdts\\b(?![\\s._:-]*(?:x|hd))",
-      "tagColor": "#00000000",
-      "tagStyle": "filled",
-      "textColor": "#00000000",
-      "type": "filter"
-    },
-    {
-      "borderColor": "#00000000",
-      "groupId": "dv-profile",
-      "id": "custom_dolby-vision-p5",
-      "imageURL": "https://raw.githubusercontent.com/bennobe967-beep/emby-badge/main/img/dolby-vision-p5-lightblue.svg",
-      "isEnabled": true,
-      "name": "Dolby Vision P5",
-      "pattern": "(?i)(?:\\bprofile[\\s:._-]*0?5(?:\\.\\d)?\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?5(?:\\.\\d)?\\b|\\b(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?5|0?5)(?:\\.\\d)?\\b|\\b(?:dbv|dv|dovi)p0?5\\b|(?:^|[^a-z])p0?5\\b)",
-      "tagColor": "#00000000",
-      "tagStyle": "filled",
-      "textColor": "#00000000",
-      "type": "filter"
-    },
-    {
-      "borderColor": "#00000000",
-      "groupId": "dv-profile",
-      "id": "custom_dolby-vision-p7",
-      "imageURL": "https://raw.githubusercontent.com/bennobe967-beep/emby-badge/main/img/dolby-vision-p7-lightblue.svg",
-      "isEnabled": true,
-      "name": "Dolby Vision P7",
-      "pattern": "(?i)(?:\\bprofile[\\s:._-]*0?7(?:\\.\\d)?\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?7(?:\\.\\d)?\\b|\\b(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?7|0?7)(?:\\.\\d)?\\b|\\b(?:dbv|dv|dovi)p0?7\\b|(?:^|[^a-z])p0?7\\b)",
-      "tagColor": "#00000000",
-      "tagStyle": "filled",
-      "textColor": "#00000000",
-      "type": "filter"
-    },
-    {
-      "borderColor": "#00000000",
-      "groupId": "dv-profile",
-      "id": "custom_dolby-vision-p8",
-      "imageURL": "https://raw.githubusercontent.com/bennobe967-beep/emby-badge/main/img/dolby-vision-p8-lightblue.svg",
-      "isEnabled": true,
-      "name": "Dolby Vision P8",
-      "pattern": "(?i)(?:\\bprofile[\\s:._-]*0?8(?:\\.\\d)?\\b|(?:dvhe|dvh1|dva1|dvav)\\.0?8(?:\\.\\d)?\\b|\\b(?:dovi|dv|dbv|dolby[\\s._-]*vision)[.\\s_-]*(?:p(?:rofile)?[.\\s_-]?0?8|0?8)(?:\\.\\d)?\\b|\\b(?:dbv|dv|dovi)p0?8\\b|(?:^|[^a-z])p0?8\\b)",
       "tagColor": "#00000000",
       "tagStyle": "filled",
       "textColor": "#00000000",
@@ -560,16 +560,16 @@
     {
       "borderColor": "#00000000",
       "color": "#00000000",
-      "id": "audio-tech",
+      "id": "dv-profile",
       "isExpanded": true,
-      "name": "Audio Tech"
+      "name": "Profile"
     },
     {
       "borderColor": "#00000000",
       "color": "#00000000",
-      "id": "dv-profile",
+      "id": "audio-tech",
       "isExpanded": true,
-      "name": "Profile"
+      "name": "Audio Tech"
     },
     {
       "borderColor": "#00000000",
